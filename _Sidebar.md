@@ -1,1 +1,1 @@
-Getting started
+[Getting Started](http://github.com/hsemix/yuga/wiki)
